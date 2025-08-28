@@ -1,0 +1,44 @@
+{
+  "inno": [
+    "/VERYSILENT",
+    "/SUPPRESSMSGBOXES",
+    "/NORESTART",
+    "/SP-"
+  ],
+  "nsis": [
+    "/S"
+  ],
+  "msi": [
+    "/qn",
+    "/norestart"
+  ],
+  "adobe": [
+    "/sAll",
+    "/rs",
+    "/rps",
+    "/l"
+  ],
+  "installshield": [
+    "/s",
+    "/v\"/qn REBOOT=ReallySuppress\""
+  ],
+  "wix": [
+    "/quiet",
+    "/norestart"
+  ],
+  "burn": [
+    "/quiet",
+    "/norestart"
+  ],
+  "squirrel": [
+    "--silent"
+  ],
+  "qt": [
+    "--silent"
+  ],
+  "unknown": [
+    "/?",
+    "/h",
+    "/help"
+  ]
+}
